@@ -1,0 +1,8 @@
+# ninja log v7
+10	967	8176601481011691	CMakeFiles/mst_test.dir/src/test_protocol.cpp.obj	c94487f3ea9b7c70
+19	825	8176606606360847	CMakeFiles/mst_core.dir/src/core/protocol.cpp.obj	2d7d5bb74121e561
+826	1239	8176606614432406	libmst_core.a	cd43076c343907e0
+1239	1608	8176606618516564	mst_test.exe	a2d7102095a9382e
+27	1047	8176614844511105	CMakeFiles/mst_core.dir/src/core/protocol.cpp.obj	2d7d5bb74121e561
+1048	1195	8176614854616495	libmst_core.a	cd43076c343907e0
+1195	1375	8176614856202734	mst_test.exe	a2d7102095a9382e
