@@ -14,7 +14,9 @@ endif()
 find_package(Threads REQUIRED)
 
 add_library(mst_core STATIC
-    src/core/protocol.cpp)
+    src/core/protocol.cpp
+    src/core/thread_pool.cpp
+    src/core/kruskal.cpp)
 
 target_include_directories(mst_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_link_libraries(mst_core PUBLIC Threads::Threads)
@@ -22,3 +24,7 @@ target_link_libraries(mst_core PUBLIC Threads::Threads)
 add_executable(mst_test src/test_protocol.cpp)
 target_link_libraries(mst_test PRIVATE mst_core)
 
+add_executable(mst_alg_test src/core/test_kruskal.cpp)
+target_link_libraries(mst_alg_test PRIVATE mst_core)
+
+#мрежовият слой и проверки за mac/windows трябва да се имплементират

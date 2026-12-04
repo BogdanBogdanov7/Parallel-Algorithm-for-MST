@@ -24,10 +24,10 @@ namespace mst
             ThreadPool& operator=(const ThreadPool&) = delete;
 
             template<typename T, typename... Args>
-            auto enqueue(T&&, Args&&... args) -> std::future<std::invoke_result_t<T, Args...>>
+            auto enqueue(T&& t, Args&&... args) -> std::future<std::invoke_result_t<T, Args...>>
             {
                 using ReturnType = std::invoke_result_t<T, Args...>;
-                auto task = std::make_shared<std::packaged_task<ReturnType()>>(std::bind(std::forward<T>(t), std::forward<Args>(args))...);
+                auto task = std::make_shared<std::packaged_task<ReturnType()>>(std::bind(std::forward<T>(t), std::forward<Args>(args)...));
 
                 std::future<ReturnType> result = task->get_future();
                 {
@@ -39,7 +39,7 @@ namespace mst
                     tasks_.emplace([task]()
                     {
                         (*task)();
-                    })
+                    });
                 }
                 condition_.notify_one();
                 return result;

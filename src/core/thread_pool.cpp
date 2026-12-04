@@ -10,7 +10,7 @@ ThreadPool::ThreadPool(std::size_t num_threads)
     }
 
     workers_.reserve(num_threads); //запазваме памет за поне num_threads брой нишки
-    for (int i = 0; i < num_threads; i++)
+    for (std::size_t i = 0; i < num_threads; i++)
     {
         workers_.emplace_back([this]()
         {
