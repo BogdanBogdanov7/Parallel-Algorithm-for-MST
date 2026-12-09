@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build",
+  "command": "/usr/bin/c++  -I\"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/include\" -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/mst_core.dir/src/core/protocol.cpp.o -c \"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp\"",
+  "file": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp",
+  "output": "CMakeFiles/mst_core.dir/src/core/protocol.cpp.o"
+},
+{
+  "directory": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build",
+  "command": "/usr/bin/c++  -I\"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/include\" -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o -c \"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp\"",
+  "file": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp",
+  "output": "CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o"
+},
+{
+  "directory": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build",
+  "command": "/usr/bin/c++  -I\"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/include\" -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o -c \"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp\"",
+  "file": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp",
+  "output": "CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o"
+},
+{
+  "directory": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build",
+  "command": "/usr/bin/c++  -I\"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/include\" -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/mst_test.dir/src/test_protocol.cpp.o -c \"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp\"",
+  "file": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp",
+  "output": "CMakeFiles/mst_test.dir/src/test_protocol.cpp.o"
+},
+{
+  "directory": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build",
+  "command": "/usr/bin/c++  -I\"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/include\" -std=c++20 -arch arm64 -Wall -Wextra -Wpedantic -o CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o -c \"/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp\"",
+  "file": "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp",
+  "output": "CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o"
+}
+]
