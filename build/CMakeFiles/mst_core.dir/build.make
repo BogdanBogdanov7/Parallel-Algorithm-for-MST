@@ -76,43 +76,43 @@ CMakeFiles/mst_core.dir/src/core/protocol.cpp.o: CMakeFiles/mst_core.dir/flags.m
 CMakeFiles/mst_core.dir/src/core/protocol.cpp.o: /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel\ Algorithm\ for\ MST/src/core/protocol.cpp
 CMakeFiles/mst_core.dir/src/core/protocol.cpp.o: CMakeFiles/mst_core.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/mst_core.dir/src/core/protocol.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_core.dir/src/core/protocol.cpp.o -MF CMakeFiles/mst_core.dir/src/core/protocol.cpp.o.d -o CMakeFiles/mst_core.dir/src/core/protocol.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_core.dir/src/core/protocol.cpp.o -MF CMakeFiles/mst_core.dir/src/core/protocol.cpp.o.d -o CMakeFiles/mst_core.dir/src/core/protocol.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp"
 
 CMakeFiles/mst_core.dir/src/core/protocol.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mst_core.dir/src/core/protocol.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp" > CMakeFiles/mst_core.dir/src/core/protocol.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp" > CMakeFiles/mst_core.dir/src/core/protocol.cpp.i
 
 CMakeFiles/mst_core.dir/src/core/protocol.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mst_core.dir/src/core/protocol.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp" -o CMakeFiles/mst_core.dir/src/core/protocol.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/protocol.cpp" -o CMakeFiles/mst_core.dir/src/core/protocol.cpp.s
 
 CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o: CMakeFiles/mst_core.dir/flags.make
 CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o: /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel\ Algorithm\ for\ MST/src/core/thread_pool.cpp
 CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o: CMakeFiles/mst_core.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o -MF CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o.d -o CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o -MF CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o.d -o CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp"
 
 CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp" > CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp" > CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.i
 
 CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp" -o CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/thread_pool.cpp" -o CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.s
 
 CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o: CMakeFiles/mst_core.dir/flags.make
 CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o: /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel\ Algorithm\ for\ MST/src/core/kruskal.cpp
 CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o: CMakeFiles/mst_core.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o -MF CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o.d -o CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o -MF CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o.d -o CMakeFiles/mst_core.dir/src/core/kruskal.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp"
 
 CMakeFiles/mst_core.dir/src/core/kruskal.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mst_core.dir/src/core/kruskal.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp" > CMakeFiles/mst_core.dir/src/core/kruskal.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp" > CMakeFiles/mst_core.dir/src/core/kruskal.cpp.i
 
 CMakeFiles/mst_core.dir/src/core/kruskal.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mst_core.dir/src/core/kruskal.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp" -o CMakeFiles/mst_core.dir/src/core/kruskal.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/kruskal.cpp" -o CMakeFiles/mst_core.dir/src/core/kruskal.cpp.s
 
 # Object files for target mst_core
 mst_core_OBJECTS = \

@@ -76,15 +76,15 @@ CMakeFiles/mst_test.dir/src/test_protocol.cpp.o: CMakeFiles/mst_test.dir/flags.m
 CMakeFiles/mst_test.dir/src/test_protocol.cpp.o: /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel\ Algorithm\ for\ MST/src/test_protocol.cpp
 CMakeFiles/mst_test.dir/src/test_protocol.cpp.o: CMakeFiles/mst_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/mst_test.dir/src/test_protocol.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_test.dir/src/test_protocol.cpp.o -MF CMakeFiles/mst_test.dir/src/test_protocol.cpp.o.d -o CMakeFiles/mst_test.dir/src/test_protocol.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_test.dir/src/test_protocol.cpp.o -MF CMakeFiles/mst_test.dir/src/test_protocol.cpp.o.d -o CMakeFiles/mst_test.dir/src/test_protocol.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp"
 
 CMakeFiles/mst_test.dir/src/test_protocol.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mst_test.dir/src/test_protocol.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp" > CMakeFiles/mst_test.dir/src/test_protocol.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp" > CMakeFiles/mst_test.dir/src/test_protocol.cpp.i
 
 CMakeFiles/mst_test.dir/src/test_protocol.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mst_test.dir/src/test_protocol.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp" -o CMakeFiles/mst_test.dir/src/test_protocol.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/test_protocol.cpp" -o CMakeFiles/mst_test.dir/src/test_protocol.cpp.s
 
 # Object files for target mst_test
 mst_test_OBJECTS = \

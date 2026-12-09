@@ -76,15 +76,15 @@ CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o: CMakeFiles/mst_alg_test
 CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o: /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel\ Algorithm\ for\ MST/src/core/test_kruskal.cpp
 CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o: CMakeFiles/mst_alg_test.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir="/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles" --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o -MF CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o.d -o CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp"
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o -MF CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o.d -o CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.o -c "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp"
 
 CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp" > CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.i
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp" > CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.i
 
 CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp" -o CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.s
+	/usr/bin/clang++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S "/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/src/core/test_kruskal.cpp" -o CMakeFiles/mst_alg_test.dir/src/core/test_kruskal.cpp.s
 
 # Object files for target mst_alg_test
 mst_alg_test_OBJECTS = \

@@ -22,10 +22,23 @@ add_library(mst_core STATIC
 target_include_directories(mst_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
 target_link_libraries(mst_core PUBLIC Threads::Threads)
 
+#мрежовият слой и проверки за mac/windows
+#|
+#|
+#|
+#v
+
+set(REACTOR_SRC src/net/reactor_mac.cpp)
+set(PLATFORM_NET_LIBS "")
+
+add_executable(mst_server src/server_main.cpp ${REACTOR_SRC})
+target_link_libraries(mst_server PRIVATE mst_core ${PLATFORM_NET_LIBS})
+
+add_executable(mst_client src/client_main.cpp)
+target_link_libraries(mst_client PRIVATE mst_core ${PLATFORM_NET_LIBS})
+
 add_executable(mst_test src/test_protocol.cpp)
 target_link_libraries(mst_test PRIVATE mst_core)
 
 add_executable(mst_alg_test src/core/test_kruskal.cpp)
 target_link_libraries(mst_alg_test PRIVATE mst_core)
-
-#мрежовият слой и проверки за mac/windows трябва да се имплементират

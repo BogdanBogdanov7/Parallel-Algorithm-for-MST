@@ -1,4 +1,6 @@
 /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles/mst_core.dir
+/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles/mst_server.dir
+/Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles/mst_client.dir
 /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles/mst_test.dir
 /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles/mst_alg_test.dir
 /Users/LENOVOBB/Documents/Програми/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build/CMakeFiles/edit_cache.dir

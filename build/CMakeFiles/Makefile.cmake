@@ -57,6 +57,8 @@ set(CMAKE_MAKEFILE_PRODUCTS
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/mst_core.dir/DependInfo.cmake"
+  "CMakeFiles/mst_server.dir/DependInfo.cmake"
+  "CMakeFiles/mst_client.dir/DependInfo.cmake"
   "CMakeFiles/mst_test.dir/DependInfo.cmake"
   "CMakeFiles/mst_alg_test.dir/DependInfo.cmake"
   )

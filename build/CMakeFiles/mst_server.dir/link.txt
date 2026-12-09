@@ -1,0 +1,1 @@
+/usr/bin/clang++ -O3 -DNDEBUG -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/mst_server.dir/src/server_main.cpp.o CMakeFiles/mst_server.dir/src/net/reactor_mac.cpp.o -o mst_server  libmst_core.a

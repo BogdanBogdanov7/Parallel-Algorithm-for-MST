@@ -1,0 +1,114 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "Threads::Threads::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Threads__Threads-Release-44e9976c3709486acd45.json",
+					"name" : "Threads::Threads",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : ".",
+					"jsonFile" : "directory-.-Release-c0864588125d49672f2a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ParallelKruskalMST",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "mst_alg_test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mst_alg_test-Release-1d735fbb1cca77c2879e.json",
+					"name" : "mst_alg_test",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mst_client::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mst_client-Release-317ecc7c13ace5878190.json",
+					"name" : "mst_client",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mst_core::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mst_core-Release-9e8cb80a7bd06ff42346.json",
+					"name" : "mst_core",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mst_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mst_server-Release-47d24e7d812522cde065.json",
+					"name" : "mst_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mst_test::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mst_test-Release-68378abceab76c100cdf.json",
+					"name" : "mst_test",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/Users/LENOVOBB/Documents/\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u0438/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST/build",
+		"source" : "/Users/LENOVOBB/Documents/\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u0438/mpr2026_KN_1MI0800606_C++_macOS/Parallel Algorithm for MST"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 12
+	}
+}

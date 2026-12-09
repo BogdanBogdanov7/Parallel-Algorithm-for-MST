@@ -130,6 +130,32 @@ mst_core/fast:
 .PHONY : mst_core/fast
 
 #=============================================================================
+# Target rules for targets named mst_server
+
+# Build rule for target.
+mst_server: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mst_server
+.PHONY : mst_server
+
+# fast build rule for target.
+mst_server/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_server.dir/build.make CMakeFiles/mst_server.dir/build
+.PHONY : mst_server/fast
+
+#=============================================================================
+# Target rules for targets named mst_client
+
+# Build rule for target.
+mst_client: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 mst_client
+.PHONY : mst_client
+
+# fast build rule for target.
+mst_client/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_client.dir/build.make CMakeFiles/mst_client.dir/build
+.PHONY : mst_client/fast
+
+#=============================================================================
 # Target rules for targets named mst_test
 
 # Build rule for target.
@@ -162,6 +188,30 @@ mst_alg_test/fast:
 test_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_prep/all
 .PHONY : test_prep/all
+
+src/client_main.o: src/client_main.cpp.o
+.PHONY : src/client_main.o
+
+# target to build an object file
+src/client_main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_client.dir/build.make CMakeFiles/mst_client.dir/src/client_main.cpp.o
+.PHONY : src/client_main.cpp.o
+
+src/client_main.i: src/client_main.cpp.i
+.PHONY : src/client_main.i
+
+# target to preprocess a source file
+src/client_main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_client.dir/build.make CMakeFiles/mst_client.dir/src/client_main.cpp.i
+.PHONY : src/client_main.cpp.i
+
+src/client_main.s: src/client_main.cpp.s
+.PHONY : src/client_main.s
+
+# target to generate assembly for a file
+src/client_main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_client.dir/build.make CMakeFiles/mst_client.dir/src/client_main.cpp.s
+.PHONY : src/client_main.cpp.s
 
 src/core/kruskal.o: src/core/kruskal.cpp.o
 .PHONY : src/core/kruskal.o
@@ -259,6 +309,54 @@ src/core/thread_pool.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_core.dir/build.make CMakeFiles/mst_core.dir/src/core/thread_pool.cpp.s
 .PHONY : src/core/thread_pool.cpp.s
 
+src/net/reactor_mac.o: src/net/reactor_mac.cpp.o
+.PHONY : src/net/reactor_mac.o
+
+# target to build an object file
+src/net/reactor_mac.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_server.dir/build.make CMakeFiles/mst_server.dir/src/net/reactor_mac.cpp.o
+.PHONY : src/net/reactor_mac.cpp.o
+
+src/net/reactor_mac.i: src/net/reactor_mac.cpp.i
+.PHONY : src/net/reactor_mac.i
+
+# target to preprocess a source file
+src/net/reactor_mac.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_server.dir/build.make CMakeFiles/mst_server.dir/src/net/reactor_mac.cpp.i
+.PHONY : src/net/reactor_mac.cpp.i
+
+src/net/reactor_mac.s: src/net/reactor_mac.cpp.s
+.PHONY : src/net/reactor_mac.s
+
+# target to generate assembly for a file
+src/net/reactor_mac.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_server.dir/build.make CMakeFiles/mst_server.dir/src/net/reactor_mac.cpp.s
+.PHONY : src/net/reactor_mac.cpp.s
+
+src/server_main.o: src/server_main.cpp.o
+.PHONY : src/server_main.o
+
+# target to build an object file
+src/server_main.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_server.dir/build.make CMakeFiles/mst_server.dir/src/server_main.cpp.o
+.PHONY : src/server_main.cpp.o
+
+src/server_main.i: src/server_main.cpp.i
+.PHONY : src/server_main.i
+
+# target to preprocess a source file
+src/server_main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_server.dir/build.make CMakeFiles/mst_server.dir/src/server_main.cpp.i
+.PHONY : src/server_main.cpp.i
+
+src/server_main.s: src/server_main.cpp.s
+.PHONY : src/server_main.s
+
+# target to generate assembly for a file
+src/server_main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/mst_server.dir/build.make CMakeFiles/mst_server.dir/src/server_main.cpp.s
+.PHONY : src/server_main.cpp.s
+
 src/test_protocol.o: src/test_protocol.cpp.o
 .PHONY : src/test_protocol.o
 
@@ -292,8 +390,13 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... mst_alg_test"
+	@echo "... mst_client"
 	@echo "... mst_core"
+	@echo "... mst_server"
 	@echo "... mst_test"
+	@echo "... src/client_main.o"
+	@echo "... src/client_main.i"
+	@echo "... src/client_main.s"
 	@echo "... src/core/kruskal.o"
 	@echo "... src/core/kruskal.i"
 	@echo "... src/core/kruskal.s"
@@ -306,6 +409,12 @@ help:
 	@echo "... src/core/thread_pool.o"
 	@echo "... src/core/thread_pool.i"
 	@echo "... src/core/thread_pool.s"
+	@echo "... src/net/reactor_mac.o"
+	@echo "... src/net/reactor_mac.i"
+	@echo "... src/net/reactor_mac.s"
+	@echo "... src/server_main.o"
+	@echo "... src/server_main.i"
+	@echo "... src/server_main.s"
 	@echo "... src/test_protocol.o"
 	@echo "... src/test_protocol.i"
 	@echo "... src/test_protocol.s"
